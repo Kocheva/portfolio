@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Разработка с ИИ на Python и JavaScript. Веб-сервисы, Telegram-боты, парсинг, дашборды и автоматизация. Шесть проектов Ольги Кочевой.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ольга Кочева — сайты, боты и автоматизация">
+  <meta property="og:description" content="Разработка с ИИ на Python и JavaScript. Веб-сервисы, Telegram-боты, парсинг, дашборды и автоматизация. Шесть проектов Ольги Кочевой.">
+  <title>Ольга Кочева — сайты, боты и автоматизация</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/Manrope_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="common.js"></script>
+  <script defer src="chart.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#content">Перейти к содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="index.html" aria-label="Ольга Кочева — главная"><svg aria-hidden="true" class="mark" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="8.3"><circle cx="18" cy="28" r="13"/><path d="M31 7v42m0-21L51 7M31 28l20 21"/></svg>Ольга Кочева</a>
+  <nav aria-label="Основное меню" id="nav">
+    <a href="#projects">Проекты</a>
+    <a href="#process">Как работаю</a>
+    <a href="demo.html">Демо</a>
+    <a href="agency.html">Для агентств</a>
+  </nav>
+  <a class="top-contact" aria-label="Telegram @okocheva" href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg><span>@okocheva</span></a>
+  <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
+</header>
+<main id="content">
+<section class="wrap intro" aria-labelledby="headline">
+  <div class="copy">
+    <p class="eyebrow"><span class="availability"></span>Python / JavaScript / Разработка с ИИ</p>
+    <h1 id="headline">Сайты, боты<br>и <em>автоматизация</em></h1>
+    <p class="lead">Ко мне можно прийти с идеей или таблицей, которую устали заполнять вручную. Я предложу решение, спроектирую интерфейс, напишу код и&nbsp;запущу сервис.</p>
+    <div class="btns"><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn primary"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить задачу</a><a class="btn secondary" href="#projects">Смотреть проекты</a></div>
+  </div>
+  <figure class="viz" aria-label="Интерактивная диаграмма на данных карты проектных лидеров">
+    <div class="wheel">
+      <svg viewBox="0 0 500 470" id="dots" aria-hidden="true"></svg>
+      <div class="stat" aria-live="polite" aria-atomic="true"><strong id="n">511</strong><span id="noun">проектов</span><small id="topic">на карте Перми</small></div>
+    </div>
+    <figcaption class="chart-filter">
+      <a href="#map" class="text-link">Карта лидеров</a>
+      <div class="picker"><select id="themes" aria-label="Тема проектов Перми"><option value="-1">Все 15 тем</option></select></div>
+    </figcaption>
+  </figure>
+</section>
+<section class="wrap works" id="projects" aria-labelledby="ptitle">
+  <div class="list-top"><h2 id="ptitle">Проекты<span class="count" id="count">6</span></h2>
+   <div role="group" aria-label="Фильтр проектов" class="filters">
+     <button aria-pressed="true" data-filter="all">Все</button><button aria-pressed="false" data-filter="service">Сайты и сервисы</button><button aria-pressed="false" data-filter="data">Данные</button><button aria-pressed="false" data-filter="bots">Боты</button><button aria-pressed="false" data-filter="auto">Автоматизация</button>
+   </div>
+  </div>
+  <span class="sr" id="filter-info" aria-live="polite"></span>
+  <div id="service-offer" hidden><p></p><a class="text-link" href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer">Обсудить задачу</a></div>
+  <div class="work-grid">
+    <article data-kind="service bots" class="work calendar">
+      <div class="cover" aria-hidden="true"><div class="frame"><img width="1280" height="1454" loading="lazy" src="assets/calendar.webp" alt=""></div><div class="phone"><img width="390" height="1235" loading="lazy" src="assets/mobile.webp" alt=""></div></div>
+      <div class="work-line"><span>Веб-сервис и DevOps</span><span>3 недели</span></div>
+      <h3><a href="#calendar" class="case-link" data-open="calendar">Календарь НКО<span class="plus"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></span></a></h3>
+      <p>Организаторы сверяют даты, участники получают личные подборки и напоминания.</p>
+    </article>
+    <article data-kind="data service" class="work map">
+      <div class="cover" aria-hidden="true"><div class="frame"><img width="1505" height="972" loading="lazy" src="assets/map.webp" alt=""></div></div>
+      <div class="work-line"><span>Данные и API</span><span>2 месяца с согласованием</span></div>
+      <h3><a href="#map" class="case-link" data-open="map">Карта проектных лидеров<span class="plus"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></span></a></h3>
+      <p>На карте можно найти эксперта по теме, территории и опыту участия в проектах.</p>
+    </article>
+    <article data-kind="service bots" class="work summit">
+      <div class="cover" aria-hidden="true"><div class="frame"><img width="1420" height="936" loading="lazy" src="assets/library.webp" alt=""></div></div>
+      <div class="work-line"><span>Закрытый сервис</span><span>2026</span></div>
+      <h3><a href="#summit" class="case-link" data-open="summit">Библиотека «Делай-саммит»<span class="plus"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></span></a></h3>
+      <p>Из 112 форматов организатор собирает программу, скачивает её и распределяет задачи по подготовке.</p>
+    </article>
+    <article data-kind="data auto" class="work reconcile">
+      <div class="cover" aria-hidden="true"><div class="mini-sheet" aria-hidden="true"><div class="mini-title"><b>Сверка актов</b><span>₽</span></div><div class="mini-row mini-head"><span>Документ</span><span>Акт А</span><span>Акт Б</span><span>Разница</span></div>
+<div class="mini-row"><span>№ 001</span><span>4 800</span><span>4 800</span><b>0</b></div><div class="mini-row warn"><span>№ 002</span><span>15 000</span><span>14 500</span><b>500</b></div><div class="mini-row"><span>№ 003</span><span>8 300</span><span>8 300</span><b>0</b></div><div class="mini-row warn"><span>№ 004</span><span>2 400</span><span>—</span><b>2 400</b></div></div></div>
+      <div class="work-line"><span>Автоматизация</span><span>2026</span></div>
+      <h3><a href="#reconcile" class="case-link" data-open="reconcile">Сверка актов для бухгалтерии<span class="plus"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></span></a></h3>
+      <p>Программа на Python сопоставляет два акта и показывает, какие операции требуют проверки.</p>
+    </article>
+    <article data-kind="service data" class="work courses">
+      <div class="cover" aria-hidden="true"><div class="frame"><img width="1402" height="951" loading="lazy" src="assets/courses.webp" alt=""></div></div>
+      <div class="work-line"><span>Каталог</span><span>2026</span></div>
+      <h3><a href="#courses" class="case-link" data-open="courses">Навигатор курсов<span class="plus"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></span></a></h3>
+      <p>Поиск по названию, навыку или организации помогает выбрать обучение из 141 программы.</p>
+    </article>
+    <article data-kind="data service" class="work report">
+      <div class="cover" aria-hidden="true"><div class="poster" aria-hidden="true"><svg viewBox="0 0 600 320" preserveAspectRatio="xMaxYMid meet"><g fill="none" stroke="#fe124e" stroke-width="2"><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(0 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(10 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(20 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(30 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(40 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(50 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(60 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(70 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(80 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(90 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(100 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(110 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(120 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(130 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(140 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(150 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(160 474 158)"/><ellipse cx="474" cy="158" rx="76" ry="155" transform="rotate(170 474 158)"/></g></svg><small>ЦЕНТР ГРАНИ &nbsp; / &nbsp; 2025</small><span>Связи,<br>которые<br><i>работают</i></span></div></div>
+      <div class="work-line"><span>Лендинг и инфографика</span><span>2026</span></div>
+      <h3><a href="#report" class="case-link" data-open="report">Годовой отчёт Центра ГРАНИ<span class="plus"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></span></a></h3>
+      <p>Публикации за год стали интерактивным отчётом с картой, показателями и фотохроникой.</p>
+    </article>
+  </div>
+</section>
+<section class="process" id="process"><div class="wrap process-inner">
+  <div><p class="eyebrow">Мой подход</p><h2>Как я работаю<br> с&nbsp;ИИ</h2><p>Веду проект под ключ, от первой схемы до работающего сервиса. Берусь и за отдельные задачи на Python и JavaScript.</p>
+   <a class="text-link" href="agency.html">Технический профиль</a></div>
+  <div class="steps">
+    <div><h3>Понимаю задачу</h3><p>Разбираю привычный порядок работы и предлагаю варианты. С помощью ChatGPT сравниваю подходы и продумываю, где пользователь может запутаться.</p></div>
+    <div><h3>Проектирую и собираю</h3><p>Продумываю структуру данных и интерфейс. С помощью Codex пишу код, подключаю API и готовлю тесты. Изменения веду в GitHub.</p></div>
+    <div><h3>Проверяю и запускаю</h3><p>Проверяю сценарии на компьютере и телефоне. Настраиваю хостинг или VPS, HTTPS и резервные копии. Для обновлений предусматриваю откат.</p></div>
+  </div>
+</div></section>
+<dialog data-case="calendar" aria-labelledby="heading-calendar">
+  <div class="dialog-shell">
+    <div class="dtop"><span>Веб-сервис и DevOps &nbsp; / &nbsp; 3 недели</span><button aria-label="Закрыть проект" class="close-case" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></button></div>
+    <div class="din">
+      <h2 id="heading-calendar">Единый календарь НКО Пермского края</h2>
+      <p class="question">Несколько команд могут назначить встречи на один день для одной аудитории. Как сверить планы, если дата ещё обсуждается и анонс публиковать рано?</p>
+      <div class="btns"><a href="https://calendar.grany-center.org/plan/" class="btn primary" rel="noopener noreferrer" target="_blank">Подобрать дату</a><a href="https://calendar.grany-center.org/" class="text-link" rel="noopener noreferrer" target="_blank">Открыть календарь</a></div>
+      <div class="gallery">
+        <div class="shot-select" role="group" aria-label="Снимки интерфейса"><button data-shot="0" aria-pressed="true">Планы</button><button data-shot="1" aria-pressed="false">Событие</button><button data-shot="2" aria-pressed="false">Афиша</button><button data-shot="3" aria-pressed="false">Телефон</button><button data-shot="4" aria-pressed="false">Дайджест</button></div>
+        <figure ><a class="enlarge" href="assets/plans.png" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Календарь партнёров в режиме «До 90 дней». Жёлтым отмечены совпадения."><img src="assets/plans.png" loading="lazy" alt="Календарь партнёров в режиме «До 90 дней». Жёлтым отмечены совпадения."></a><figcaption>Календарь партнёров в режиме «До 90 дней». Жёлтым отмечены совпадения.</figcaption></figure><figure hidden><a class="enlarge" href="assets/event.png" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Карточка события с напоминанием и экспортом в личный календарь."><img src="assets/event.png" loading="lazy" alt="Карточка события с напоминанием и экспортом в личный календарь."></a><figcaption>Карточка события с напоминанием и экспортом в личный календарь.</figcaption></figure><figure hidden><a class="enlarge" href="assets/calendar.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Афиша на учебных данных, версия для компьютера."><img src="assets/calendar.webp" loading="lazy" alt="Афиша на учебных данных, версия для компьютера."></a><figcaption>Афиша на учебных данных, версия для компьютера.</figcaption></figure><figure hidden><a class="enlarge" href="assets/mobile.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Афиша на учебных данных, мобильная версия."><img src="assets/mobile.webp" loading="lazy" alt="Афиша на учебных данных, мобильная версия."></a><figcaption>Афиша на учебных данных, мобильная версия.</figcaption></figure><figure hidden><a class="enlarge" href="assets/digest.png" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Обложка недельного дайджеста."><img src="assets/digest.png" loading="lazy" alt="Обложка недельного дайджеста."></a><figcaption>Обложка недельного дайджеста.</figcaption></figure>
+      </div>
+      <h3>Моя работа</h3><p>Разделила сервис на публичную афишу с модерацией и закрытый календарь для партнёров. В планах можно указать только месяц, увидеть совпадения на 90 дней вперёд и перейти к обзору на год. В афишу попадают только согласованные анонсы.</p>
+      <h3>Как это устроено</h3><p>Спроектировала четыре Django-приложения и базу из 54 таблиц с 67 внешними ключами. Реализовала JSON API, фильтрацию без перезагрузки, интеграцию Яндекс Карт и выгрузку в ICS. Почтовые уведомления идут через очередь с повторными попытками и SMTP. Telegram Bot API проверила в тестовой среде.</p>
+      <p>Перед релизом успешно прошли 471 серверный тест и 13 браузерных сценариев Playwright. При сбое обновления сработал автоматический откат. После исправления переключение версии и контрольные проверки заняли 7,9 секунды. Отдельно проверила восстановление базы из зашифрованной копии.</p>
+      <p class="stack">Python 3.12 · Django 5.2 · PostgreSQL 17 · JavaScript · FullCalendar · Playwright</p>
+      <aside><h3>Что попробовать</h3><p>В подборе даты выберите «Представители НКО» и Пермь. Сервис учитывает также онлайн-события, а сроки заявок показывает отдельно.</p><div class="btns"><a href="https://calendar.grany-center.org/plan/" class="btn primary" rel="noopener noreferrer" target="_blank">Подобрать дату</a><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn simple"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить похожую задачу</a></div></aside>
+    </div>
+  </div>
+</dialog>
+<dialog data-case="map" aria-labelledby="heading-map">
+  <div class="dialog-shell">
+    <div class="dtop"><span>Данные и API &nbsp; / &nbsp; 2 месяца</span><button aria-label="Закрыть проект" class="close-case" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></button></div>
+    <div class="din">
+      <h2 id="heading-map">Карта проектных лидеров Пермского края</h2>
+      <p class="question">Как найти человека, который уже работал с нужной темой в конкретном городе? В открытых источниках данные о проектах, организациях и людях разбросаны по разным страницам.</p>
+      <div class="btns"><a href="https://karta-liderov-perm.grany-center.org/#/map" class="btn primary" rel="noopener noreferrer" target="_blank">Исследовать карту</a><a href="https://karta-liderov-perm.grany-center.org/" class="text-link" rel="noopener noreferrer" target="_blank">Открыть обзор</a></div>
+      <div class="gallery">
+        
+        <figure ><a class="enlarge" href="assets/map.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Муниципалитеты, темы и список лидеров для выбранной территории."><img src="assets/map.webp" loading="lazy" alt="Муниципалитеты, темы и список лидеров для выбранной территории."></a><figcaption>Муниципалитеты, темы и список лидеров для выбранной территории.</figcaption></figure>
+      </div>
+      <h3>Моя работа</h3><p>Организовала сбор данных с сайта Фонда президентских грантов и получение сведений из ЕГРЮЛ через API ФНС. Связала проекты, организации и роли людей. Спроектировала поиск, интерактивную карту и фильтры с пересчётом показателей.</p>
+      <h3>Как это устроено</h3><p>В обзоре можно совместить тему с ролью, например найти экспертов по инклюзии. На карте можно переключаться между проектами, организациями и ролями. У выбранной территории меняются показатели и список лидеров.</p>
+      <p>В опубликованной версии представлены 705 проектов из 16 муниципалитетов и 151 человек. Два месяца включают сбор материалов и согласование с заказчиком.</p>
+      <p class="stack">Парсинг · API ФНС · ЕГРЮЛ · JavaScript · Визуализация данных</p>
+      <aside><h3>Что попробовать</h3><p>Откройте Пермь и выберите тему «Инклюзия». В этой выборке 94 проекта из 511 и 18 лидеров.</p><div class="btns"><a href="https://karta-liderov-perm.grany-center.org/#/map" class="btn primary" rel="noopener noreferrer" target="_blank">Исследовать карту</a><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn simple"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить похожую задачу</a></div></aside>
+    </div>
+  </div>
+</dialog>
+<dialog data-case="summit" aria-labelledby="heading-summit">
+  <div class="dialog-shell">
+    <div class="dtop"><span>Закрытый сервис &nbsp; / &nbsp; 2026</span><button aria-label="Закрыть проект" class="close-case" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></button></div>
+    <div class="din">
+      <h2 id="heading-summit">Библиотека организатора «Делай-саммита»</h2>
+      <p class="question">Большое руководство помогает понять методику. Организатору ещё нужны расписание на конкретный день, ответственные и план подготовки.</p>
+      <div class="btns"><a href="demo.html#program" class="btn primary">Собрать программу</a><a href="https://kocheva.github.io/library/" class="text-link" rel="noopener noreferrer" target="_blank">Вход по паролю</a></div>
+      <div class="gallery">
+        <div class="shot-select" role="group" aria-label="Снимки интерфейса"><button data-shot="0" aria-pressed="true">Программа</button><button data-shot="1" aria-pressed="false">План задач</button><button data-shot="2" aria-pressed="false">Главная</button></div>
+        <figure ><a class="enlarge" href="assets/program.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Конструктор программы, длительность и экспорт."><img src="assets/program.webp" loading="lazy" alt="Конструктор программы, длительность и экспорт."></a><figcaption>Конструктор программы, длительность и экспорт.</figcaption></figure><figure hidden><a class="enlarge" href="assets/preparation.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. План из 33 задач со статусами и ответственными."><img src="assets/preparation.webp" loading="lazy" alt="План из 33 задач со статусами и ответственными."></a><figcaption>План из 33 задач со статусами и ответственными.</figcaption></figure><figure hidden><a class="enlarge" href="assets/library.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Стартовая страница с четырьмя сценариями для организатора."><img src="assets/library.webp" loading="lazy" alt="Стартовая страница с четырьмя сценариями для организатора."></a><figcaption>Стартовая страница с четырьмя сценариями для организатора.</figcaption></figure>
+      </div>
+      <h3>Моя работа</h3><p>Собрала библиотеку из 112 форматов и спроектировала путь от выбора сессий до готовой программы. Добавила рабочий план из 33 задач, руководство, чек-листы, разбор сложных ситуаций и Telegram-бота.</p>
+      <h3>Как это устроено</h3><p>В конструкторе можно менять порядок сессий, задавать дни, время и площадки, скачивать DOCX или печатать программу в PDF. План с ответственными и статусами сохраняется на устройстве и выгружается в XLSX.</p>
+      <p>Доступ к библиотеке ограничен. Здесь показаны экраны рабочего продукта и отдельная мини-версия конструктора с учебными примерами.</p>
+      <p class="stack">JavaScript · Telegram-бот · DOCX · XLSX · Печать в PDF</p>
+      <aside><h3>Что попробовать</h3><p>Переключайте экраны ниже или откройте демо, добавьте сессии и скачайте расписание.</p><div class="btns"><a href="demo.html#program" class="btn primary">Собрать программу</a><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn simple"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить похожую задачу</a></div></aside>
+    </div>
+  </div>
+</dialog>
+<dialog data-case="reconcile" aria-labelledby="heading-reconcile">
+  <div class="dialog-shell">
+    <div class="dtop"><span>Автоматизация &nbsp; / &nbsp; 2026</span><button aria-label="Закрыть проект" class="close-case" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></button></div>
+    <div class="din">
+      <h2 id="heading-reconcile">Поиск расхождений в актах сверки</h2>
+      <p class="question">В двух актах могут различаться суммы, а отдельной операции может вообще не быть у второй стороны. Бухгалтеру нужно быстро найти такие строки.</p>
+      <div class="btns"><a href="demo.html#compare" class="btn primary">Попробовать сверку</a></div>
+      
+      <h3>Моя работа</h3><p>Разработала на Python программу для сравнения актов. Разделила задачу на чтение документов, приведение записей к общему виду, сопоставление операций и вывод расхождений.</p>
+      <h3>Как это устроено</h3><p>Для демонстрации подготовила упрощённый пример на JavaScript. Он сравнивает суммы по номеру документа, различает нулевую сумму и пропуск и позволяет скачать результат в CSV.</p>
+      <p>Демонстрация работает в браузере на вымышленных суммах. Исходные акты и данные контрагентов здесь не используются.</p>
+      <p class="stack">Python · Обработка документов · Сопоставление данных · Excel</p>
+      <aside><h3>Что попробовать</h3><p>Измените сумму в акте Б или очистите поле. Вы увидите, что именно нужно проверить.</p><div class="btns"><a href="demo.html#compare" class="btn primary">Попробовать сверку</a><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn simple"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить похожую задачу</a></div></aside>
+    </div>
+  </div>
+</dialog>
+<dialog data-case="courses" aria-labelledby="heading-courses">
+  <div class="dialog-shell">
+    <div class="dtop"><span>Каталог &nbsp; / &nbsp; 2026</span><button aria-label="Закрыть проект" class="close-case" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></button></div>
+    <div class="din">
+      <h2 id="heading-courses">Навигатор образовательных курсов</h2>
+      <p class="question">Человек знает, чему хочет научиться, но может не знать названия курса или образовательной площадки.</p>
+      <div class="btns"><a href="https://obrazovatelnye-kursi.grany-center.org/?topic=digital" class="btn primary" rel="noopener noreferrer" target="_blank">Посмотреть подборку</a><a href="https://obrazovatelnye-kursi.grany-center.org/" class="text-link" rel="noopener noreferrer" target="_blank">Все программы</a></div>
+      <div class="gallery">
+        
+        <figure ><a class="enlarge" href="assets/courses.webp" target="_blank" rel="noopener" aria-label="Открыть в полном размере. Выбор темы, поиск по навыку и фильтрация каталога."><img src="assets/courses.webp" loading="lazy" alt="Выбор темы, поиск по навыку и фильтрация каталога."></a><figcaption>Выбор темы, поиск по навыку и фильтрация каталога.</figcaption></figure>
+      </div>
+      <h3>Моя работа</h3><p>Собрала базу программ и разложила её по восьми темам. Спроектировала каталог с поиском по навыкам, фильтрами по формату обучения и возможностью сохранить интересные курсы.</p>
+      <h3>Как это устроено</h3><p>Пользователь начинает с темы или поискового запроса, уточняет подборку по параметрам и возвращается к избранному. Выбранной темой можно поделиться по ссылке.</p>
+      <p>141 программа в восьми темах. Например, в разделе «Цифровые инструменты, данные и ИИ» доступно пять программ.</p>
+      <p class="stack">JavaScript · Поиск · Фильтры · Избранное</p>
+      <aside><h3>Что попробовать</h3><p>Откройте подборку по цифровым инструментам. Уточните режим прохождения или выберите другую тему.</p><div class="btns"><a href="https://obrazovatelnye-kursi.grany-center.org/?topic=digital" class="btn primary" rel="noopener noreferrer" target="_blank">Посмотреть подборку</a><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn simple"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить похожую задачу</a></div></aside>
+    </div>
+  </div>
+</dialog>
+<dialog data-case="report" aria-labelledby="heading-report">
+  <div class="dialog-shell">
+    <div class="dtop"><span>Лендинг и инфографика &nbsp; / &nbsp; 2026</span><button aria-label="Закрыть проект" class="close-case" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/></svg></button></div>
+    <div class="din">
+      <h2 id="heading-report">«Связи, которые работают»</h2>
+      <p class="question">Год работы отражён в десятках публикаций. Как помочь читателю увидеть, в каких регионах работал Центр и что удалось сделать в каждом из них?</p>
+      <div class="btns"><a href="https://report-2025.grany-center.org/#geography" class="btn primary" rel="noopener noreferrer" target="_blank">Посмотреть географию</a><a href="https://report-2025.grany-center.org/" class="text-link" rel="noopener noreferrer" target="_blank">Открыть отчёт</a></div>
+      
+      <h3>Моя работа</h3><p>Написала Python-скрипты для сбора сведений о мероприятиях из социальных сетей. Разработала концепцию, структуру, оформление и код лендинга с итогами 2025 года.</p>
+      <h3>Как это устроено</h3><p>Связала показатели с описаниями проектов и фотохроникой. На карте разделила географию программ и города публичных выступлений, чтобы читатель мог рассмотреть каждую группу отдельно.</p>
+      <p>Отчёт опубликован в 2026 году. В нём показаны 26 регионов программ и семь городов публичных площадок. Это география работы Центра за отчётный год.</p>
+      <p class="stack">Python · Парсинг · Инфографика · Интерактивная карта</p>
+      <aside><h3>Что попробовать</h3><p>Откройте «Географию» и переключите слои карты, чтобы увидеть места проведения программ и публичных выступлений.</p><div class="btns"><a href="https://report-2025.grany-center.org/#geography" class="btn primary" rel="noopener noreferrer" target="_blank">Посмотреть географию</a><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn simple"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Обсудить похожую задачу</a></div></aside>
+    </div>
+  </div>
+</dialog>
+</main>
+<footer id="contact"><div class="wrap">
+  <div class="foot-top"><div><h2>Что нужно сделать?</h2>
+  <p>Напишите, кто будет пользоваться решением и что сейчас занимает много времени. Можно начать с пары предложений или примера без личных данных.</p></div>
+  <a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn primary"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Написать в Telegram</a></div>
+  <div class="foot-bottom"><span>© Ольга Кочева, 2026</span><a href="#top">Наверх</a></div>
+</div></footer>
+</body>
+</html>
