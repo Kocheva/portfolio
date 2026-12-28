@@ -33,7 +33,7 @@
   <div class="profile-heading">
     <p class="eyebrow"><span class="availability"></span>Разработка с ИИ &nbsp; / &nbsp; Для агентств</p>
     <h1>Ольга Кочева</h1>
-    <h2>Fullstack-разработчик<br><em>Python + JavaScript</em></h2>
+    <h2>AI-разработчик<br><em>Веб-сервисы и автоматизация</em></h2>
     <p class="lead">Самостоятельно веду клиентские проекты от&nbsp;идеи до&nbsp;запуска. Проектирую базы данных и&nbsp;интерфейсы, пишу код с&nbsp;помощью ChatGPT и&nbsp;Codex, тестирую и&nbsp;разворачиваю сервисы на&nbsp;VPS.</p>
     <div class="btns"><a href="https://t.me/okocheva" target="_blank" rel="noopener noreferrer" class="btn primary"><svg class="icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M21.87 3.32a1.4 1.4 0 0 0-1.42-.26C17.39 4.24 5.94 8.86 2.3 10.37c-1.9.75-1.75 1.52-.26 1.98l4.8 1.49 10.63-6.57c.54-.37.98-.13.56.25L9.22 15.5l-.32 4.37c.46 0 .65-.2.91-.46l2.26-2.22 4.69 3.43c1.23.7 2.04.28 2.34-1.08l3.05-14.4c.14-.73.09-1.43-.28-1.82Z"/></svg>Предложить проект</a><a class="btn secondary" href="demo.html">Запустить демо</a></div>
   </div>
@@ -48,12 +48,12 @@
   </div>
 </section>
 <section class="wrap agency-cases">
-  <div class="agency-intro"><h2>Два готовых проекта</h2><a href="index.html#projects" class="text-link">Все шесть кейсов</a></div>
+  <div class="agency-intro"><h2>Избранные проекты</h2><a href="index.html#projects" class="text-link">Все восемь кейсов</a></div>
   <article class="profile-case">
     <div><p class="eyebrow">3 недели</p><h3>Календарь НКО <br>Пермского края</h3></div>
     <div><p>Чтобы организаторы могли сверять даты, а участники получать анонсы, я объединила закрытый планировщик и публичную афишу. Разработала сервис на Django, настроила рассылки и развернула его на VPS.</p>
       <div class="profile-links"><a class="text-link" href="https://calendar.grany-center.org/plan/" rel="noopener noreferrer" target="_blank">Проверить подбор даты</a><a href="index.html#calendar">Разобрать кейс</a></div>
-      <details><summary>Архитектура и выпуск обновления</summary><p>Четыре приложения Django, PostgreSQL 17, 54 таблицы, 67 внешних ключей. Для уведомлений использовала Transactional Outbox. Почтовая доставка работает через SMTP. Интеграцию с Telegram Bot API проверила в тестовой среде.</p><p>При обновлении возникла ошибка со статическими файлами. Автоматический откат вернул рабочую версию. После исправления я повторила переключение и проверила сохранность пользовательских данных и истории отправок.</p></details>
+      <details><summary>Архитектура и выпуск обновления</summary><p>Четыре приложения Django, PostgreSQL 17, 54 таблицы, 67 внешних ключей. Для уведомлений использовала Transactional Outbox. Почтовая доставка работает через SMTP. Подключила Telegram-ботов для подписчиков и модераторов.</p><p>При обновлении возникла ошибка со статическими файлами. Автоматический откат вернул рабочую версию. После исправления я повторила переключение и проверила сохранность пользовательских данных и истории отправок.</p></details>
     </div>
   </article>
   <article class="profile-case">
@@ -63,13 +63,21 @@
       <details><summary>Проверить результат фильтрации</summary><p>В Перми к теме инклюзии отнесены 94 проекта из 511. При смене темы или муниципалитета карта пересчитывает доли и обновляет список людей. Ссылку на конкретную выборку можно отправить коллегам.</p></details>
     </div>
   </article>
+  <article class="profile-case">
+    <div><p class="eyebrow">Авторские приложения</p><h3>От библиотеки до коллажа</h3></div>
+    <div><p>В «Мастерской образов» автор готовит выпуск из личной коллекции. Участник открывает его в «Дримборде» и собирает коллаж без подключения к сети. Оба приложения я проверяю на практике.</p>
+      <div class="profile-links"><a class="text-link" href="index.html#workshop">Мастерская образов</a><a class="text-link" href="index.html#dreamboard">Дримборд</a></div>
+      <details><summary>Формат обмена и проверка</summary><p>Приложение на Node.js проверяет содержимое архива до сохранения. В редакторе на Vue и Konva можно работать с подготовленными копиями, вырезать фрагменты и рисовать. Для проверки переноса работ между компьютерами использую Playwright.</p></details>
+    </div>
+  </article>
 </section>
 <section class="agency-stack"><div class="wrap profile-case">
   <div><p class="eyebrow">Вайбкодинг</p><h2>Что делаю я<br>и что поручаю ИИ</h2></div>
   <div><p>Я определяю, какой результат нужен пользователю, проектирую сценарии, принимаю решения по архитектуре и проверяю каждый релиз. Код создаю с помощью ИИ.</p>
     <dl><dt>ChatGPT</dt><dd>Обсуждаю варианты решения, продумываю исключения, разбираю сообщения об ошибках и планирую проверки.</dd>
       <dt>Codex</dt><dd>Ставлю задачи на реализацию функций и тестов, проверяю изменения в GitHub и прохожу сценарии в браузере.</dd>
-      <dt>Разработка</dt><dd>Python, Django, PostgreSQL, JavaScript, HTML, CSS, JSON API, Telegram Bot API, парсинг, инфографика и дашборды.</dd>
+      <dt>Сайты и CMS</dt><dd>Проектирую структуру сайта и интерфейс, верстаю адаптивные страницы, работаю с WordPress, Joomla и Drupal. Переношу контент между системами.</dd>
+      <dt>Разработка</dt><dd>Python, Django, PostgreSQL, JavaScript, TypeScript, Vue, Node.js, HTML, CSS, JSON API, Telegram Bot API, парсинг, инфографика и дашборды.</dd>
       <dt>Запуск</dt><dd>GitHub, pull requests, командная строка, SSH, Ubuntu, Nginx, Gunicorn, systemd, TLS, резервное копирование и откат.</dd></dl>
   </div>
 </div></section>

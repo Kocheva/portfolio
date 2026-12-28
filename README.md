@@ -8,7 +8,14 @@
 - [Для агентств и команд разработки](agency.html)
 - [Интерактивная сверка](demo.html#compare), [конструктор программы](demo.html#program) и [мини-игра](demo.html#game)
 
-Шесть отдельных ссылок на кейсы заканчиваются на index.html#calendar, index.html#map, index.html#summit, index.html#reconcile, index.html#courses и index.html#report.
+## Восемь проектов
+
+- [Календарь НКО](https://kocheva.github.io/portfolio/#calendar) и [карта проектных лидеров](https://kocheva.github.io/portfolio/#map)
+- [Библиотека «Делай-саммит»](https://kocheva.github.io/portfolio/#summit) и [сверка актов](https://kocheva.github.io/portfolio/#reconcile)
+- [Навигатор курсов](https://kocheva.github.io/portfolio/#courses) и [годовой отчёт](https://kocheva.github.io/portfolio/#report)
+- [Мастерская образов](https://kocheva.github.io/portfolio/#workshop) и [Дримборд](https://kocheva.github.io/portfolio/#dreamboard)
+
+Последние два кейса показывают два этапа работы с изображениями. На снимках вымышленные данные и учебные иллюстрации. Личная коллекция и исходный код приложений в этот репозиторий не входят.
 
 ## Публикация через GitHub Pages
 

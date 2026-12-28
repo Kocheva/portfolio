@@ -334,3 +334,9 @@ dialog::backdrop{background:#12172980;backdrop-filter:blur(4px)}
  .intro .btns .btn{font-size:.94rem}
 }
 @media(min-width:791px) and (max-width:950px){.stat{top:48%}.stat small{max-width:7.5em}}
+
+/* Парные проекты на тестовых материалах */
+.workshop .cover{background:#f6e6cf}
+.dreamboard .cover{background:#e3e1fb}
+.workshop .frame,.dreamboard .frame{top:9%;width:90%;left:5%}
+.workshop .frame img,.dreamboard .frame img,dialog[data-case="workshop"] .enlarge img,dialog[data-case="dreamboard"] .enlarge img{height:auto}
